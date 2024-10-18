@@ -1,0 +1,3 @@
+## Welcome to the cool-site wiki!
+
+More to come soon... 

@@ -4,4 +4,8 @@
 
 **Getting Started on macOS**
 
-- [Setup Guide](
+- [Setup Guide](https://github.com/lschmader/cool-site/wiki/Setup-Guide)
+
+**Features**
+
+- [Features](

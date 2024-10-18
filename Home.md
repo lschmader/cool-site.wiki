@@ -4,6 +4,6 @@
 
 - [Home](https://github.com/lschmader/cool-site/wiki)
 
-- [Setup Guide](
+- [Setup Guide](https://github.com/lschmader/cool-site/wiki/SetupGuide)
 
-- [Features](
+- [Features](https://github.com/lschmader/cool-site/wiki/Features)

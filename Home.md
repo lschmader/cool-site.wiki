@@ -2,7 +2,7 @@
 
 ### Table of Contents
 
-- [Home](
+- [Home](https://github.com/lschmader/cool-site/wiki)
 
 - [Setup Guide](
 

@@ -8,4 +8,4 @@
 
 **Features**
 
-- [Features](
+- [Features](https://github.com/lschmader/cool-site/wiki/Features)

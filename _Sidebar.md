@@ -6,6 +6,4 @@
 
 - [Setup Guide](https://github.com/lschmader/cool-site/wiki/Setup-Guide)
 
-**Features**
-
 - [Features](https://github.com/lschmader/cool-site/wiki/Features)
